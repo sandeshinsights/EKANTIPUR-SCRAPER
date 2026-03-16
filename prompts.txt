@@ -1,0 +1,22 @@
+1. Write a Python Playwright script that opens https://ekantipur.com and navigates to the मनोरञ्जन (Entertainment) section.
+
+2. Using Playwright, extract the top 5 news articles from the मनोरञ्जन section with title, image URL, category, and author.
+
+3. Show how to safely handle missing elements (for example when an author name is not present) using Python and Playwright.
+
+4. Some images on Ekantipur appear to be lazy-loaded. How can I extract the correct image URL using Playwright if `src` is empty but `data-src` exists?
+
+5. Write Python code to save scraped data into `output.json` with UTF-8 encoding and `ensure_ascii=False` so Nepali text is preserved.
+
+6. How can I use Playwright selectors to reliably extract elements instead of fragile XPath selectors?
+
+7. Write a Playwright function to extract the "Cartoon of the Day" section from the Ekantipur homepage including title and image URL.
+
+8. Show how to structure the final JSON output so that it contains:
+
+   * entertainment_news (list)
+   * cartoon_of_the_day (object)
+
+9. How can I add basic error handling in a Playwright scraping loop so that missing elements do not break the script?
+
+10. Provide a clean structure for a Python Playwright scraper with separate functions for scraping sections and a `main()` function that saves the final JSON.
